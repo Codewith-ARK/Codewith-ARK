@@ -23,7 +23,12 @@ I'm still learning, and much of that happens by experimenting. Right now I'm exp
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./fabric-ledger.png" alt="Fabric Ledger dashboard" />
+      <img 
+        width="1920" 
+        height="1080" 
+        alt="Fabric Ledger dashboard" 
+        src="https://github.com/user-attachments/assets/fa8a7975-c7a3-4774-a1fd-37526935c560" 
+      />
       <h3>Fabric Ledger</h3>
       <p>Local-first inventory and sales for fabric retailers, with cloud sync.</p>
       <sub>React · TypeScript · IndexedDB · PostgreSQL · Drizzle</sub>
