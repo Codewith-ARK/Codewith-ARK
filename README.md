@@ -1,49 +1,95 @@
-# 💫 About Me:
+# Hey, I'm ARK 👋
 
-## Hello World! <img src="https://em-content.zobj.net/source/animated-noto-color-emoji/356/waving-hand_1f44b.gif" width="24px" height="24px" />
+**Software Developer by profession. Builder by curiosity.**
 
-- 😀 My name is **`Abdul Rehman Khan`**, but you can call me **`ARK`**
-- 👩🏻‍💻 I am a **`Front End Developer`**
-- 📚 Currently learning **`React ⚛`**
-- 😎 I am profficient in **`HTML`**, **`CSS`**, **`JavaScript`**
-- 🤗 I Love creating porjects that **`Help the Community`**
-- 📧 khan456tdm@gmail.com 
-- 🌐 [iamARK.tech](https://iamARK.tech)
+I'm Abdul Rehman Khan, a Full Stack Software Developer based in Karachi, Pakistan.
 
-## 💡 Top Creations:
-- **[Portfolio](https://iamARK.tech)** - My personal portfolio website.
-- **[GadgetWala](https://abdullah-dev5.github.io/E-Commerce)** - an e-commerce store website.
-- **[USMS Notes](https://github.com/codewith-ark/usms-notes)** - a website to distribute CS Learning Resouces.
-- **[My Watchlist - (Under Development)](https://codewith-ark.github.io/watchlist/)** - a movie watchlist web application
-- **[Muft Taleem](https://github.com/Codewith-ARK/mufttaleem)** - a project built to provide free resources for learning **Computer Science**.
-- **[DSA Notes](https://github.com/Codewith-ARK/DSA-notes)** - sharing my knowldge of DSA.
+I enjoy turning *"What if we built something like this?"* into actual, working software.
 
-## 🌐 Socials:
+From designing intuitive interfaces and engineering backend systems to experimenting with AI, building SaaS applications and exploring unconventional ideas — I love working across the different layers of software development.
 
-<div align="center">
+Currently building software professionally at **Scanditech**, while spending my own time experimenting, learning and bringing ideas to life.
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/codewithark) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/iamARK) 
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/codewithark) 
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@codewithark)
-
-</div>
-<!--
-# 💻 Tech Stack:
-<div align="center">
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=java&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=flat&logo=markdown&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=Flutter&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=flat&logo=dart&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=flat&logo=bootstrap&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=flat&logo=jquery&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![ANDROID](https://img.shields.io/badge/android-%2320232a.svg?style=flat&logo=android&logoColor=%a4c639) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Adobe Illustrator](https://img.shields.io/badge/adobeillustrator-%23FF9A00.svg?style=flat&logo=adobeillustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobephotoshop-%2331A8FF.svg?style=flat&logo=adobephotoshop&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white)
--->
-</div>
-
-# 📊 GitHub Stats:
-
-<div align="center">
-
-  ![](https://github-readme-streak-stats.herokuapp.com/?user=codewith-ark&theme=dracula&hide_border=false)
-</div>
+- 🌐 [Portfolio - https://iamark.vercel.app](https://iamark.vercel.app)
+- 💼 [LinkedIn - linkedin.com/in/iamark](https://www.linkedin.com/in/iamark)
+- 📧 [Email - abdulrehmankhan.dev@gmail.com](mailto:abdulrehmankhan.dev@gmail.com)
 
 ---
 
-[![](https://visitcount.itsvg.in/api?id=codewith-ark&icon=0&color=0)](https://visitcount.itsvg.in)
+## ⚡ A little about how I work
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I don't like limiting myself to a single technology, framework or area of development. I enjoy understanding how things work, connecting different technologies and figuring out how to make them work together.
+
+- 🎨 I care about how **software looks, feels and functions**.
+- 🧩 I enjoy **breaking down complex problems** into practical solutions.
+- 🛠️ I **build across the stack**, from interfaces to databases.
+- 💡 I love brainstorming, prototyping and experimenting with new ideas.
+- 🤝 I'm always open to **collaboration, contributions** and **different perspectives**.
+
+I believe the best developers aren't necessarily the ones who know the most technologies, but the ones who know how to learn, adapt and build with them.
+
+## 🧰 My developer toolkit
+
+| Category               | Technologies                               |
+|------------------------|--------------------------------------------|
+| **Frontend**           | React, TypeScript, JavaScript, HTML, CSS    |
+| **UI & UX**            | Ant Design, shadcn/ui, Responsive Design   |
+| **Backend**            | Python, FastAPI, Node.js, REST APIs         |
+| **Data & Persistence** | PostgreSQL, SQLite, IndexedDB               |
+| **Architecture**       | Local-first applications, SaaS, Modular Systems |
+| **Tools**              | Git, GitHub, Docker, Vite, Vercel           |
+| **Exploring**          | C#, ASP.NET Core, EF Core, AI & RAG         |
+
+My toolkit is constantly evolving. I prefer choosing the right technology for the problem rather than shaping the problem around my favourite technology.
+
+## 🚀 From ideas to applications
+
+Here's a glimpse of what happens when curiosity meets code.
+
+### [Fabric Ledger](https://github.com/Codewith-ARK/fabric-ledger-web)
+
+*What if inventory management didn't depend on an internet connection?*
+
+A local-first inventory and sales management application for fabric retailers, exploring offline persistence, stock reconciliation, authentication and cloud synchronisation.
+
+`React` `TypeScript` `IndexedDB` `PostgreSQL` `Drizzle`
+
+### [Capsule Hub](https://github.com/Codewith-ARK/cv-creator)
+
+*What if you could build multiple résumés without rewriting the same information?*
+
+A modular professional document platform built around reusable content blocks, flexible data models and full-stack SaaS architecture.
+
+`React` `Python` `FastAPI` `PostgreSQL` `shadcn/ui`
+
+### [Explore more of my experiments →](https://github.com/Codewith-ARK?tab=repositories)
+
+Not every repository is a finished product. Some are experiments, some are learning experiences, and some are ideas waiting to become something bigger.
+
+That's part of the process.
+
+## 🧪 Things I find interesting
+
+- Building useful products from scratch.
+- Creative frontend engineering and interactive experiences.
+- Designing simple solutions to complicated business problems.
+- AI-powered applications and intelligent information retrieval.
+- Open-source software, knowledge sharing and developer communities.
+
+## 🌱 Always a work in progress
+
+There's always another technology to explore, another problem to solve and another way to improve something I've already built. Currently, I'm expanding my knowledge of the .NET ecosystem, backend architecture and AI-powered software development.
+
+## 🤝 Let's build something
+
+I'm interested in working with people who enjoy challenging assumptions, exchanging ideas and building meaningful software.
+
+Whether it's an engineering opportunity, an open-source contribution, an interesting side project or simply a conversation about an idea — I'm open to it.
+
+**Have something interesting in mind? Let's talk.**
+
+[🌐 - https://iamark.vercel.app](https://iamark.vercel.app) || [💼 - linkedin.com/in/iamark](https://www.linkedin.com/in/iamark) || [📧 - abdulrehmankhan.dev@gmail.com](mailto:abdulrehmankhan.dev@gmail.com)
+
+---
+
+*Stay curious. Keep building.*
