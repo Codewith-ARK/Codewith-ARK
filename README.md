@@ -1,8 +1,8 @@
-# Hey, I'm ARK 👋
+<img width="2172" height="724" alt="Neon Glass Developer Portfolio Banner" src="https://github.com/user-attachments/assets/08234948-8cd5-496c-9c5e-4c4a4a447588" />
 
-**Software Developer by profession. Builder by curiosity.**
+## **Software Developer by profession 👨🏼‍💻 Builder by curiosity 🛠️**
 
-I'm Abdul Rehman Khan, a Full Stack Software Developer based in Karachi, Pakistan.
+I'm **Abdul Rehman Khan**, a **Frontend-Focused Full Stack Software Developer** based in Karachi, Pakistan.
 
 I enjoy turning *"What if we built something like this?"* into actual, working software.
 
